@@ -20,7 +20,7 @@ We offer quality toys that inspire creativity, learning, and fun for children of
 
 📍 Store Address
 
-B2, IP Mission Arcade
+GF-17, IP Mission Arcade
 Station Road, Anand, Gujarat 388001
 
 📞 Contact
